@@ -1,4 +1,4 @@
-Welcome to the Project-Demo wiki!
+Welcome to the Project-Demo wiki! Follow the links to reach the respective wiki page.
 
 [Introduction](https://github.com/Embedded-Systems-Team/Project-Demo/wiki/Introduction)
 
