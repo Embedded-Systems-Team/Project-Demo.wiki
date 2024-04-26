@@ -5,7 +5,7 @@ Welcome to the Project-Demo wiki! Follow the links to reach the respective wiki 
 [Hardware Setup](https://github.com/Embedded-Systems-Team/Project-Demo/wiki/Hardware-Setup)
 
 
-[Signal Processing Block](https://github.com/Embedded-Systems-Team/Project-Demo/wiki/Visualization-Setup-&-Code)
+[Signal Processing Block](https://github.com/Embedded-Systems-Team/Project-Demo/wiki/Signal-Processing-Block)
 
 [Visualization Setup & Code](https://github.com/Embedded-Systems-Team/Project-Demo/wiki/Visualization-Setup-&-Code)
 
