@@ -22,7 +22,6 @@
    ```
 3. To run the Flask app, navigate to your project directory in the terminal and type:
    ```bash
-   export FLASK_APP=app.py  # Use `set` instead of `export` on Windows
    flask run
    ```
 
