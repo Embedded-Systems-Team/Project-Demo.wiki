@@ -1,4 +1,9 @@
-Welcome to the Project-Demo wiki! Follow the links to reach the respective wiki page.
+Welcome to the Project-Demo wiki for the Project Tilt Tracker! Follow the links to reach the respective wiki page.
+
+# Team members 
+
+Dennis Zubov 
+Siddhi Vishwas Pandare
 
 [Introduction](https://github.com/Embedded-Systems-Team/Project-Demo/wiki/Introduction)
 
