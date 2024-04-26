@@ -1,6 +1,8 @@
 
 
 IMU ICM - 20948 Connections
+
+
 <img src="https://github.com/Embedded-Systems-Team/Project-Demo/blob/master/documents/icm.jpg" width="300" height="300">
 
 
@@ -45,6 +47,8 @@ RGB LEDs
 | GND   | 2     |
 
 
-<img src="https://github.com/Embedded-Systems-Team/Project-Demo/blob/master/documents/cir%20diagram.jpg" width="300" height="300">
+Breadboard wiring 
+
+<img src="https://github.com/Embedded-Systems-Team/Project-Demo/blob/master/documents/breadboard%20wiring.jpg" width="300" height="300">
 
 
