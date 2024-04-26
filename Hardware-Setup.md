@@ -43,7 +43,7 @@ RGB LEDs
 
 | MBED  | LED 2 |
 |-------|-------|
-| p23   | 1   (330 ohms resistor in series)  |
+| p22   | 1   (330 ohms resistor in series)  |
 | GND   | 2     |
 
 
