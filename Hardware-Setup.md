@@ -1,8 +1,8 @@
 
 
 IMU ICM - 20948 Connections
+<img src="https://github.com/Embedded-Systems-Team/Project-Demo/blob/master/documents/icm.jpg" width="300" height="300">
 
-[https://github.com/Embedded-Systems-Team/Project-Demo/blob/master/documents/icm.jpg](ICM 20948)
 
 | IMU | MBED                            |
 |-----|---------------------------------|
@@ -14,8 +14,9 @@ IMU ICM - 20948 Connections
 
 Wiring for Sparkfun Class D audio amp breakout board  (TPA2005D1)
 
-![TPA2005D1](https://github.com/Embedded-Systems-Team/Project-Demo/blob/master/documents/_scaled_classdbreakout.jpg)
-![Speaker](https://github.com/Embedded-Systems-Team/Project-Demo/blob/master/documents/pcbspeaker.jpg)
+<img src="https://github.com/Embedded-Systems-Team/Project-Demo/blob/master/documents/_scaled_classdbreakout.jpg" width="300" height="300">
+
+<img src="https://github.com/Embedded-Systems-Team/Project-Demo/blob/master/documents/pcbspeaker.jpg" width="300" height="300">
 
 | MBED                 | TPA2005D1         | Speaker |
 |----------------------|-------------------|---------|
@@ -27,7 +28,11 @@ Wiring for Sparkfun Class D audio amp breakout board  (TPA2005D1)
 
 
 RGB LEDs
-![RBG LEDs](https://github.com/Embedded-Systems-Team/Project-Demo/blob/master/documents/rgb%20led.png)
+
+
+<img src="https://github.com/Embedded-Systems-Team/Project-Demo/blob/master/documents/rgb%20led.png" width="300" height="300">
+
+
 
 | MBED  | LED 1 |
 |-------|-------|
@@ -40,8 +45,6 @@ RGB LEDs
 | GND   | 2     |
 
 
-![Circuit Diagram](https://github.com/Embedded-Systems-Team/Project-Demo/blob/master/documents/cir%20diagram.jpg) with <width="100" height="100">
-
-
+<img src="https://github.com/Embedded-Systems-Team/Project-Demo/blob/master/documents/cir%20diagram.jpg" width="300" height="300">
 
 
