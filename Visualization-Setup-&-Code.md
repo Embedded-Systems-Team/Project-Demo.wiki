@@ -23,6 +23,7 @@
 3. Install the required libraries using the requirements file:
    ```bash
    pip install -r requirements.txt
+   npm i
    ```
 4. To run the Flask app, navigate to your project directory in the terminal and type:
    ```bash
