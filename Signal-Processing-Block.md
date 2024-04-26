@@ -1,4 +1,3 @@
-# Signal Processing Overview
 
 ## Accelerometer System Modelling
 
@@ -39,7 +38,7 @@ A complementary filter combines the accelerometer and gyroscope readings to calc
 `α` is the filter coefficient tuned to 0.8, `Δt` is the sampling period.
 
 
-<img src="https://your-image-url.type" width="100" height="100">
+<img src="https://github.com/Embedded-Systems-Team/Project-Demo/blob/master/documents/signal%20processing.jpg" width="100" height="100">
 
 
 
