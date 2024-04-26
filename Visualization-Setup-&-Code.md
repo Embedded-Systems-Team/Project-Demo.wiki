@@ -20,12 +20,15 @@
    ```
    git clone https://github.com/Embedded-Systems-Team/position-data-visualizer.git
    ```
-3. Install the required libraries using the requirements file:
+3. Install the required python libraries using the requirements file:
    ```bash
    pip install -r requirements.txt
+   ```
+4. Install the required node js libraries using npm:
+   ```bash
    npm i
    ```
-4. To run the Flask app, navigate to your project directory in the terminal and type:
+5. To run the Flask app, plug in your MBED, open the terminal and type:
    ```bash
    flask run
    ```
