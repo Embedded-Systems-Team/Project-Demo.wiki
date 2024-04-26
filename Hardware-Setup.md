@@ -2,6 +2,8 @@
 
 IMU ICM - 20948 Connections
 
+[https://github.com/Embedded-Systems-Team/Project-Demo/blob/master/documents/icm.jpg](ICM 20948)
+
 | IMU | MBED                            |
 |-----|---------------------------------|
 | gnd | gnd                             |
@@ -36,6 +38,10 @@ RGB LEDs
 |-------|-------|
 | p23   | 1   (330 ohms resistor in series)  |
 | GND   | 2     |
+
+
+![Circuit Diagram](https://github.com/Embedded-Systems-Team/Project-Demo/blob/master/documents/cir%20diagram.jpg) with <width="100" height="100">
+
 
 
 
