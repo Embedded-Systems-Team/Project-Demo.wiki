@@ -12,7 +12,7 @@ IMU ICM - 20948 Connections
 | Vin | Vout (3.3V)                     |
 | DA  | p28                             |
 | CL  | p27                             |
-| ADO | gnd (use alternate I2C address) |
+| ADO | gnd                             |
 
 Wiring for Sparkfun Class D audio amp breakout board  (TPA2005D1)
 
