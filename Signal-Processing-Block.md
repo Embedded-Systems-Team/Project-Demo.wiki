@@ -20,7 +20,7 @@ The gyroscope provides the angular rate, which can be integrated to estimate the
 
 - Angular rate estimation for Pitch angle (Θ):
 
-$$ϕ_{dot} = cos(ϕ_{t-1}) * ωy - sin(ϕ_{t-1}) * ωz$$
+$$Θ_{dot} = cos(ϕ_{t-1}) * ωy - sin(ϕ_{t-1}) * ωz$$
 
 - Angle estimation for Roll angle (ϕ):
 $$ϕ_{dot} = ωx + sin(ϕ_{t-1}) * tan(Θ_{t-1}) * ωy + cos(ϕ_{t-1}) * tan(Θ_{t-1}) * ωz$$
