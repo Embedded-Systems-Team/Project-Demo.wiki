@@ -1,3 +1,5 @@
+
+
 IMU ICM - 20948 Connections
 
 | IMU | MBED                            |
@@ -10,6 +12,8 @@ IMU ICM - 20948 Connections
 
 Wiring for Sparkfun Class D audio amp breakout board  (TPA2005D1)
 
+![TPA2005D1](https://github.com/Embedded-Systems-Team/Project-Demo/blob/master/documents/_scaled_classdbreakout.jpg)
+![Speaker](https://github.com/Embedded-Systems-Team/Project-Demo/blob/master/documents/pcbspeaker.jpg)
 
 | MBED                 | TPA2005D1         | Speaker |
 |----------------------|-------------------|---------|
@@ -21,6 +25,7 @@ Wiring for Sparkfun Class D audio amp breakout board  (TPA2005D1)
 
 
 RGB LEDs
+![RBG LEDs](https://github.com/Embedded-Systems-Team/Project-Demo/blob/master/documents/rgb%20led.png)
 
 | MBED  | LED 1 |
 |-------|-------|
